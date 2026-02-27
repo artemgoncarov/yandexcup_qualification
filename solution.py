@@ -41,6 +41,7 @@ def main():
         max_model_len=4096,
         seed=SEED,
         allowed_local_media_path=os.path.abspath('images'),
+        attn_backend="flash-attn",
     )
 
     with open('input.pickle', "rb") as input_file:
